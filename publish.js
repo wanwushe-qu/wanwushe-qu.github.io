@@ -42,7 +42,7 @@ var urls=[
 	'txulaarlw.cc',
 ];                                                                                                                  
 
-var JumpPage="https://wanwu63.com";
+var JumpPage="https://wanwu64.com";
 
 var newestUrls = [];
 
