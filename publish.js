@@ -42,7 +42,7 @@ var urls=[
 	'dszrbmep.cc',
 ];                                                                                                                  
 
-var JumpPage="https://wanwu64.com";
+var JumpPage="https://wanwu67.com";
 
 var newestUrls = [];
 
