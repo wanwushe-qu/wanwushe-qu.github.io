@@ -42,7 +42,7 @@ var urls=[
 	'uzzzfdrav.cc',
 ];                                                                                                                  
 
-var JumpPage="https://wanwu67.com";
+var JumpPage="https://wanwu70.com";
 
 var newestUrls = [];
 
