@@ -42,7 +42,7 @@ var urls=[
 	'jdpgjaoed.cc',
 ];                                                                                                                  
 
-var JumpPage="https://wanwu70.com";
+var JumpPage="https://wanwu71.com";
 
 var newestUrls = [];
 
