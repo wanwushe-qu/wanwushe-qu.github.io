@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'lpkwvmivpa.cc',
 	'mtasejkpf.cc',
 	'ytblzdbwf.cc',
-	'jdpgjaoed.cc',
 ];                                                                                                                  
 
 var JumpPage="https://wanwu71.com";
